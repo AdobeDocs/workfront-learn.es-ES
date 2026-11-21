@@ -8,7 +8,7 @@ role: User
 level: Intermediate
 activity: deploy
 team: Technical Marketing
-last-substantial-update: '2023-06-27T00:00:00.000Z'
+last-substantial-update: '2026-11-16T00:00:00.000Z'
 jira: KT-13530
 doc-type: video
 exl-id: bd82f007-0d15-4031-94dd-2f41c158c3a2
@@ -28,13 +28,11 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T14:58:15.610Z'
-source-git-commit: 0c963b3f3c4e4367e21040e36d8a23fac7eb759c
+source-git-commit: bd651d786270bc9ef2a4ae08efbd84be90916fe6
 workflow-type: tm+mt
-source-wordcount: 33
+source-wordcount: '33'
 ht-degree: 63%
-
 ---
-
 # Tipos de duración maestros y restricciones de tareas
 
 {{$include /help/_includes/understand-and-manage-duration-types-and-task-constraints.md}}
