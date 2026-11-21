@@ -19,7 +19,7 @@ En este vídeo, aprenderá las siguientes cosas sobre los tipos de duración y l
 >[!VIDEO](https://video.tv.adobe.com/v/3420986/?quality=12&learn=on&enablevpops=1)
 
 
-Para obtener información sobre cómo crear una vista Tipos de duración y restricciones de tareas, consulte la actividad **Vista Tipos de duración y restricciones de tareas** en [Crear una vista básica](https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view).
+Para obtener información sobre cómo crear una vista Tipos de duración y restricciones de tareas, consulte la actividad **Vista Tipos de duración y restricciones de tareas** en [Crear una vista básica](https://experienceleague.adobe.com/es/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view).
 
 Para obtener más información sobre los tipos de duración, consulte [Duración de la tarea y tipos de duración](https://experienceleague.adobe.com/docs/workfront/using/manage-work/tasks/task-duration-and-duration-types/task-duration-duration-type.html?lang=es).
 
